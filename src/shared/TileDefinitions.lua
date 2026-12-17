@@ -53,7 +53,7 @@ return {
 			weight = 6,
 			maxPlaced = Constants.AnimalTileCount,
 		},
-		end = {
+		["end"] = {
 			id = "end",
 			name = "The Deep Treasure",
 			description = "The final tile. Reach the treasure to win!",

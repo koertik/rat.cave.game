@@ -81,7 +81,7 @@ local function hookTool(tool)
 end
 
 player.CharacterAdded:Connect(function(character)
-	local backpack = character:WaitForChild("Backpack")
+	local backpack = player:WaitForChild("Backpack")
 	for _, tool in ipairs(backpack:GetChildren()) do
 		hookTool(tool)
 	end

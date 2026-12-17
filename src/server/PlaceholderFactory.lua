@@ -28,7 +28,7 @@ local TILE_COLORS = {
 	spawner_bomber = Color3.fromRGB(64, 64, 128),
 	bridge = Color3.fromRGB(128, 96, 54),
 	animal = Color3.fromRGB(84, 116, 84),
-	end = Color3.fromRGB(156, 126, 44),
+	["end"] = Color3.fromRGB(156, 126, 44),
 }
 
 -- openEdges: set of direction names that get NO wall (passage or expandable edge)
